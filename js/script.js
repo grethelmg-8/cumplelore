@@ -25,10 +25,6 @@ const RECUERDOS = [
   { foto: "img/otros/recuerdo2.jpeg" },
   { foto: "img/otros/recuerdo3.jpeg" },
   { foto: "img/otros/recuerdo4.jpeg" },
-  { foto: "img/otros/recuerdo5.jpeg" },
-  { foto: "img/otros/recuerdo6.jpeg" },
-  { foto: "img/otros/recuerdo7.jpeg" },
-
 ];
 
 /* ===== Utilidades ===== */
