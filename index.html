@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¡Feliz cumpleaños!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="portada">
+  <main id="portada" class="centro">
+    <div class="adornos" aria-hidden="true"><span>♡</span><span>✿</span><span>✦</span><span>♡</span><span>✿</span><span>✦</span></div>
+    <h1> ✨ ¡Feliz cumpleaños Lore! ✨</h1>
+    <img class="foto-portada" src="img/portada.png" alt="Foto de la cumpleañera">
+    <p class="sub">Hay algo guardado para ti, hecho con el cariño de quien te ama.</p>
+    <a id="abrir" class="boton latido" href="regalo.html" target="marco">Toca aquí para abrir tu regalo</a>
+  </main>
+  <iframe id="marco" name="marco" class="oculto" title="Tu regalo"></iframe>
+  <audio id="musica" src="audio/Rayitodeluz.mp3" loop preload="auto"></audio>
+  <button id="control-musica" class="musica oculto" type="button" aria-label="Reproducir música">♪ Música</button>
+</body>
+</html>
